@@ -1,0 +1,1077 @@
+{
+  "version": 1,
+  "id": "7e19e889-c6d6-4928-b70d-bce7e48f3bb4",
+  "title": "재원",
+  "owner": "곽재원",
+  "ownerAvatar": null,
+  "ownerInfo": {},
+  "theme": "light",
+  "wallpaper": null,
+  "wallpaperStyle": "aurora",
+  "clock": "15:21",
+  "date": "2019-07-19",
+  "clockMode": "fixed",
+  "lockTextTone": "dark",
+  "lockAlerts": [
+    {
+      "id": "61b9e053-e3e3-477c-8401-55bedf76c4c2",
+      "app": "messages",
+      "ref": "db0d80be-cc4d-4bf5-875f-1c22deb47c1c"
+    }
+  ],
+  "lockCode": "",
+  "lockWallpaper": null,
+  "homeWallpaper": null,
+  "lockWallpaperStyle": "aurora",
+  "homeWallpaperStyle": "aurora",
+  "showApps": {
+    "messages": true,
+    "contacts": true,
+    "photos": true,
+    "notes": true,
+    "music": false,
+    "calendar": false,
+    "diary": false,
+    "scrapbook": false,
+    "sns": false,
+    "calls": true,
+    "instory": false,
+    "browser": true
+  },
+  "appLayout": {
+    "home": [
+      "sns",
+      "calls",
+      "contacts",
+      "messages",
+      "photos",
+      "browser",
+      "notes",
+      "music",
+      "scrapbook"
+    ],
+    "dock": [
+      "instory",
+      "calendar",
+      "diary"
+    ]
+  },
+  "homePageCount": 1,
+  "homeSlots": {
+    "messages": 14,
+    "contacts": 13,
+    "photos": 15,
+    "notes": 17,
+    "music": 18,
+    "scrapbook": 21,
+    "sns": 19,
+    "calls": 12,
+    "browser": 16
+  },
+  "widgets": [
+    {
+      "id": "92074528-abb3-40b4-b60a-bdb1776a430e",
+      "type": "dday",
+      "size": "4x1",
+      "slot": 0,
+      "title": "누나",
+      "date": "2015-07-07",
+      "countStart": false,
+      "src": null,
+      "style": "number"
+    },
+    {
+      "id": "5281675d-d098-449e-a1f9-76b4821a797e",
+      "type": "weather",
+      "size": "2x2",
+      "slot": 4,
+      "style": "card",
+      "place": "",
+      "temperature": 21,
+      "condition": "sun",
+      "summary": ""
+    },
+    {
+      "id": "51cc9f63-0add-44a2-b670-461a7c957e76",
+      "type": "memo",
+      "size": "2x2",
+      "slot": 6,
+      "page": 0,
+      "style": "preview",
+      "noteRef": "cd631223-bdcb-40b7-9e4f-3329733378b8"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "4a25436d-83e5-4ee6-b8a7-c228b7e5a789",
+      "name": "누나",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": null
+    },
+    {
+      "id": "142a317e-e76d-4741-8199-6763cb35bcac",
+      "name": "엄마",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": null
+    },
+    {
+      "id": "97e2f35e-a1e1-4855-9dc1-f48a9940d410",
+      "name": "코치님",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": null
+    },
+    {
+      "id": "83101eef-a83b-43ef-8b96-696ffc5c549e",
+      "name": "감독님",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": null
+    }
+  ],
+  "threads": [
+    {
+      "id": "db0d80be-cc4d-4bf5-875f-1c22deb47c1c",
+      "contactId": "4a25436d-83e5-4ee6-b8a7-c228b7e5a789",
+      "messages": [
+        {
+          "id": "b1996ddd-7802-42f1-9fa5-56e187ce28ff",
+          "kind": "date",
+          "text": "Friday, December 18, 2016",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2016,
+            "month": 12,
+            "day": 18,
+            "weekday": 5
+          }
+        },
+        {
+          "id": "132887a9-1df5-45d9-807c-a70dbb5e933f",
+          "from": "me",
+          "text": "전화 안 받네",
+          "time": "03:04"
+        },
+        {
+          "id": "78e4e055-3420-4978-8357-959185371783",
+          "from": "them",
+          "text": "누구세요",
+          "time": "03:07"
+        },
+        {
+          "id": "7025987b-5946-4392-8420-4d0a09ea56ba",
+          "from": "me",
+          "text": "누구게요?",
+          "time": "03:08"
+        },
+        {
+          "id": "d57e706d-e965-4340-b84a-39e7c0fe0233",
+          "from": "them",
+          "text": "?",
+          "time": "03:08"
+        },
+        {
+          "id": "ab86bf58-274c-4c8f-8093-e6cf6a762e4e",
+          "from": "me",
+          "text": "ㅋㅋㅋㅋㅋㅋ",
+          "time": "03:08"
+        },
+        {
+          "id": "d3eca3b8-387d-43d4-a9b7-78e7f887b9a2",
+          "from": "me",
+          "text": "남자친구도 못 알아봐",
+          "time": "03:08"
+        },
+        {
+          "id": "879d7d85-4880-46f6-97f5-58d344be4487",
+          "from": "them",
+          "text": "헐",
+          "time": "03:08"
+        },
+        {
+          "id": "f94bdf38-f007-4361-8292-2cb1db682f46",
+          "from": "them",
+          "text": "뭐야?",
+          "time": "03:08"
+        },
+        {
+          "id": "40bf8f9e-cd8f-445c-8dda-cebcd5ff10fb",
+          "from": "them",
+          "text": "번호 왜 바꿨어?",
+          "time": "03:08"
+        },
+        {
+          "id": "c91a6225-0f1f-4109-8888-297f11614027",
+          "from": "me",
+          "text": "폰 바꿨어요",
+          "time": "03:08"
+        },
+        {
+          "id": "cc4c4283-c69f-43b7-9cd0-e80742b3aae0",
+          "from": "me",
+          "text": "엄마가 강림고 가게 된 거 축하한다고 사줬어요",
+          "time": "03:09"
+        },
+        {
+          "id": "a6e0328b-81d7-4376-9d2e-6b1e99df4ca8",
+          "from": "me",
+          "text": "바꾸는 김에 누나랑 번호 맞추고 싶어서 좀 훔쳤는데 안 되나",
+          "time": "03:09"
+        },
+        {
+          "id": "20b78118-318e-4aa3-a96d-1e7a1679f999",
+          "from": "them",
+          "text": "헐 ㅋㅋ",
+          "time": "03:09"
+        },
+        {
+          "id": "aa4d4d29-ef13-4016-b682-820ac2da17ae",
+          "from": "them",
+          "text": "너 나 좋아해?",
+          "time": "03:09"
+        },
+        {
+          "id": "af4e51bf-f5fa-4090-957b-b5e4c61086f9",
+          "from": "me",
+          "text": "당연한 걸 묻고 그래",
+          "time": "03:09"
+        },
+        {
+          "id": "00f6f982-d95d-46f0-8c44-97e7d7005089",
+          "kind": "date",
+          "text": "Friday, December 25",
+          "dateParts": {
+            "mode": "calendar",
+            "month": 12,
+            "day": 25,
+            "weekday": 5
+          }
+        },
+        {
+          "id": "7eb40364-d949-4705-85a5-25e0e34ffe2d",
+          "from": "them",
+          "text": "재원아 메리 크리스마스",
+          "time": "03:11"
+        },
+        {
+          "id": "00453216-9969-4aa5-a65b-5b27f9bd6257",
+          "from": "me",
+          "text": "누나도 메리 크리스마스",
+          "time": "03:11"
+        },
+        {
+          "id": "80933bc0-b6e8-4006-b1ae-08cb2f55633f",
+          "from": "me",
+          "text": "이따 봐요",
+          "time": "03:11"
+        },
+        {
+          "id": "6a1988c2-a695-4c72-92ec-85138eb0bd13",
+          "kind": "date",
+          "text": "Sunday, January 8, 2017",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2017,
+            "month": 1,
+            "day": 8,
+            "weekday": 0
+          }
+        },
+        {
+          "id": "1852daa9-6c09-437a-ae3b-138db545b885",
+          "from": "them",
+          "text": "잘 들어갔어?",
+          "time": "03:12"
+        },
+        {
+          "id": "d8988833-3944-4fea-bd21-daca58b12b31",
+          "from": "them",
+          "text": "춥지 ㅠㅠ",
+          "time": "03:12"
+        },
+        {
+          "id": "9598049a-571f-49f5-88c4-e5fbcc41041f",
+          "from": "me",
+          "text": "이제 막 들어왔어요",
+          "time": "03:13"
+        },
+        {
+          "id": "df7f4831-ffd8-4420-ae15-49958e816462",
+          "from": "me",
+          "text": "춥긴 누나가 더 추웠을 것 같은데",
+          "time": "03:13"
+        },
+        {
+          "id": "e5102cb4-fcd3-42d2-9da2-32cc4986c6e5",
+          "from": "me",
+          "text": "죄송해요 붙잡아둬서",
+          "time": "03:13"
+        },
+        {
+          "id": "631a6365-6911-4139-93e3-3c064ae2ae15",
+          "from": "them",
+          "text": "내가 가기 싫다고 한 건데 뭐",
+          "time": "03:13"
+        },
+        {
+          "id": "2b27b53e-d1af-41e6-a95a-49b95b698153",
+          "from": "them",
+          "text": "영화 재밌었지?",
+          "time": "03:13"
+        },
+        {
+          "id": "4df6a7d3-141f-4aa2-8bd7-424bdd8a11ff",
+          "from": "me",
+          "text": "네",
+          "time": "03:13"
+        },
+        {
+          "id": "f94923a4-0cdf-4563-b7d4-2d2d9732672d",
+          "from": "me",
+          "text": "생각보다요",
+          "time": "03:14"
+        },
+        {
+          "id": "ba4ccde9-b124-4561-8416-549884380aee",
+          "from": "them",
+          "text": "이것도 무스비",
+          "time": "03:14"
+        },
+        {
+          "id": "90bdbd90-0bba-4c86-a2cb-29ea10a373c9",
+          "from": "me",
+          "text": "ㅋㅋㅋㅋㅋ",
+          "time": "03:14"
+        },
+        {
+          "id": "eaa79aa3-2be7-4f31-80f1-829b50eda1a5",
+          "from": "me",
+          "text": "그거 언제 그만할 거예요",
+          "time": "03:14"
+        },
+        {
+          "id": "bea69b01-660e-4d73-a9b5-85836e6e5048",
+          "from": "them",
+          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "time": "03:14"
+        },
+        {
+          "id": "b9e984a6-1d55-4263-b0d1-83447d1e496f",
+          "from": "them",
+          "text": "전화하자",
+          "time": "03:14"
+        },
+        {
+          "id": "55a9195e-7654-4f47-8285-40f5a058209a",
+          "from": "me",
+          "text": "씻고 걸게요",
+          "time": "03:14"
+        },
+        {
+          "id": "2439fa42-a187-4c60-bcca-02accd8c3d26",
+          "kind": "date",
+          "text": "Friday, April 28, 2017",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2017,
+            "month": 4,
+            "day": 28,
+            "weekday": 5
+          }
+        },
+        {
+          "id": "d499e6c4-1e4f-4103-a1fb-b7858efc087c",
+          "from": "them",
+          "text": "훈련장 앞이야",
+          "time": "03:17"
+        },
+        {
+          "id": "c0255136-3abb-4153-8188-bd2d658e5c88",
+          "from": "them",
+          "text": "인기쟁이구만",
+          "time": "03:17"
+        },
+        {
+          "id": "d548b9b8-e05e-484f-a952-de442cc4d6a3",
+          "from": "me",
+          "text": "잠시만",
+          "time": "03:18"
+        },
+        {
+          "id": "f176caf1-6394-42a0-8893-54b260405835",
+          "from": "me",
+          "text": "누나 왔다고요?",
+          "time": "03:18"
+        },
+        {
+          "id": "8abca2b8-b1e0-4a79-8b5b-e5b3bb759289",
+          "from": "me",
+          "text": "잠시만 기다려요",
+          "time": "03:18"
+        },
+        {
+          "id": "2776bc35-c7d4-487f-8f39-caf0b5499ce3",
+          "from": "me",
+          "text": "금방 나가요",
+          "time": "03:18"
+        },
+        {
+          "id": "74fff1ec-bf6e-4a9c-b3c5-26aa94e1bfdf",
+          "from": "them",
+          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "time": "03:18"
+        },
+        {
+          "id": "b4cc9866-d840-48e8-9344-e0fd9e04dfb6",
+          "from": "them",
+          "text": "천천히 나와도 되거든",
+          "time": "03:18"
+        },
+        {
+          "id": "45af631d-5f64-43f1-9491-1d20ad7228c9",
+          "from": "them",
+          "text": "승리 투수 님 훈련 빼먹지 마세요",
+          "time": "03:18"
+        },
+        {
+          "id": "93d5ecd5-7558-48ee-b35b-55475b2668f5",
+          "kind": "date",
+          "text": "Tuesday, June 20, 2017",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2017,
+            "month": 6,
+            "day": 20,
+            "weekday": 2
+          }
+        },
+        {
+          "id": "d01cbf5f-31ee-4a8a-8760-db58adf794c8",
+          "from": "me",
+          "text": "연습실 앞이에요",
+          "time": "03:19"
+        },
+        {
+          "id": "63174719-9b9e-4b39-8193-7eef601475c4",
+          "from": "me",
+          "text": "무슨 연습을 이 시간까지 해",
+          "time": "03:20"
+        },
+        {
+          "id": "8580af27-b2ff-4561-959f-d46828a271fa",
+          "from": "them",
+          "text": "헐",
+          "time": "03:20"
+        },
+        {
+          "id": "c8955556-67b5-4076-99c9-0f22a0a8797d",
+          "from": "them",
+          "text": "너 오늘 경기 있는 날이잖아",
+          "time": "03:20"
+        },
+        {
+          "id": "58e8cc39-186b-45ac-93de-e7ac53d434d0",
+          "from": "me",
+          "text": "끝났죠",
+          "time": "03:20"
+        },
+        {
+          "id": "19ec4739-4ce3-4ff9-b3d4-1cc9309fa5b6",
+          "from": "me",
+          "text": "끝나자마자 온 건데 나와주질 않네",
+          "time": "03:21"
+        },
+        {
+          "id": "31665217-a573-4b61-bcfd-f9e58ca53fd1",
+          "from": "them",
+          "text": "기달",
+          "time": "03:21"
+        },
+        {
+          "id": "9a020d68-2d9c-4b21-a2af-9b66a7bf556b",
+          "from": "them",
+          "text": "기다려",
+          "time": "03:21"
+        },
+        {
+          "id": "6e107f51-258b-41e6-8c3f-2e2b404086c9",
+          "from": "them",
+          "text": "누나지금바로나간다",
+          "time": "03:21"
+        },
+        {
+          "id": "7e49a38b-71ef-4720-ba34-f1d29fe78427",
+          "from": "me",
+          "text": "뛰지 말고요",
+          "time": "03:21"
+        },
+        {
+          "id": "ed3615e6-ff78-4b1b-b1fd-9014fcbccc18",
+          "kind": "date",
+          "text": "Friday, July 11, 2017",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2017,
+            "month": 7,
+            "day": 11,
+            "weekday": 5
+          }
+        },
+        {
+          "id": "83944849-e657-49ae-a914-110fdc58e608",
+          "from": "them",
+          "text": "강림고 에이스 투수 곽재원 님",
+          "time": "03:23"
+        },
+        {
+          "id": "16ebffb4-5b4a-4d5e-b91e-c6b215fd931a",
+          "from": "them",
+          "text": "경기 잘 봤습니다",
+          "time": "03:23"
+        },
+        {
+          "id": "07b57b24-552a-4758-8f85-fb8b6949ea18",
+          "from": "them",
+          "text": "팬이에요",
+          "time": "03:23"
+        },
+        {
+          "id": "9a332e4d-87d9-4db7-bfbd-21062849a6f2",
+          "from": "me",
+          "text": "보고 싶어요",
+          "time": "03:23"
+        },
+        {
+          "id": "d930420c-1960-4450-be63-58339dbd2ed7",
+          "from": "them",
+          "text": "내가 더",
+          "time": "03:24"
+        },
+        {
+          "id": "b2a98600-3595-4879-bc75-2c0503d80b46",
+          "from": "them",
+          "text": "내 투수 님은 실물이 나은데~ ㅠㅠ",
+          "time": "03:24"
+        },
+        {
+          "id": "d58baa12-9159-4746-b724-0803e9c5e90d",
+          "from": "me",
+          "text": "누나만 그렇게 생각해요",
+          "time": "03:24"
+        },
+        {
+          "id": "92765a94-e7ac-4016-9e92-ef279a5601fc",
+          "from": "them",
+          "text": "안 들려",
+          "time": "03:24"
+        },
+        {
+          "id": "2b370bf8-390a-4aae-9493-94d8fac1d0eb",
+          "kind": "date",
+          "text": "Sunday, November 19, 2017",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2017,
+            "month": 11,
+            "day": 19,
+            "weekday": 0
+          }
+        },
+        {
+          "id": "649a3387-65b2-4d8b-97d3-eab127e142a3",
+          "from": "me",
+          "text": "동계 가기 전에 휴일 받았어요",
+          "time": "03:25"
+        },
+        {
+          "id": "28890fe0-68b2-4339-918a-0792dc388535",
+          "from": "me",
+          "text": "어디라도 갈까요?",
+          "time": "03:26"
+        },
+        {
+          "id": "6b51e757-c627-420e-84e3-634e81ef242c",
+          "from": "me",
+          "text": "연주회 준비 때문에 바쁜가",
+          "time": "03:26"
+        },
+        {
+          "id": "b866bd30-5b16-4627-8296-078cfab2bdff",
+          "from": "them",
+          "text": "응 미안해",
+          "time": "03:26"
+        },
+        {
+          "id": "b1af5bc0-f0b2-489b-b61b-f204f62f25a7",
+          "from": "them",
+          "text": "ㅠㅠ",
+          "time": "03:26"
+        },
+        {
+          "id": "ff3dd668-7451-4579-84ed-ab6427586fc5",
+          "from": "them",
+          "text": "이따 보러 갈게",
+          "time": "03:26"
+        },
+        {
+          "id": "edc1fbec-d1a0-405d-b00e-2029bce601c6",
+          "from": "me",
+          "text": "늦잖아요",
+          "time": "03:26"
+        },
+        {
+          "id": "2f121549-2bee-465e-9a78-e58bc81e47e0",
+          "from": "me",
+          "text": "제가 갈게요",
+          "time": "03:26"
+        },
+        {
+          "id": "4f95a7f3-6f2b-4b5b-83da-67b5ba3cdbe4",
+          "kind": "date",
+          "text": "Sunday, December 24, 2017",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2017,
+            "month": 12,
+            "day": 24,
+            "weekday": 0
+          }
+        },
+        {
+          "id": "c6ed36d0-319c-42ff-b689-fa4bcb42e7ff",
+          "from": "me",
+          "text": "내일 보는 거 안 잊었죠?",
+          "time": "03:27"
+        },
+        {
+          "id": "78eb519c-bed2-4fe4-b5e1-246351153cf4",
+          "from": "me",
+          "text": "신년 되면 또 바쁘니까 내일은 종일 같이 있어요",
+          "time": "03:27"
+        },
+        {
+          "id": "7fd766e6-c914-4ff4-979f-13443acd7109",
+          "from": "them",
+          "text": "응",
+          "time": "03:27"
+        },
+        {
+          "id": "28e7e6a4-d4a6-49f1-8906-05ee8f45bcbd",
+          "from": "them",
+          "text": "얼른 자",
+          "time": "03:28"
+        },
+        {
+          "id": "2c79beb0-b99f-462b-9a1a-3e537f9352c8",
+          "from": "me",
+          "text": "잘 자요",
+          "time": "03:28"
+        },
+        {
+          "id": "95325563-48fc-43ba-9d4a-bf4aa0d51536",
+          "from": "them",
+          "text": "재원이 너도",
+          "time": "03:28"
+        },
+        {
+          "id": "3935f04b-c446-4f21-89a2-9efffc2221b4",
+          "from": "them",
+          "text": "잘 자 좋아해",
+          "time": "03:28"
+        },
+        {
+          "id": "b89fd42d-aea5-49b1-b443-5c52b11a7b3b",
+          "from": "me",
+          "text": "좋아한다는 말 엄청 오랜만에 듣네",
+          "time": "03:28"
+        },
+        {
+          "id": "89e718c5-8a2f-4776-a02d-d47b1784754d",
+          "from": "me",
+          "text": "저도요 좋아해요",
+          "time": "03:28"
+        },
+        {
+          "id": "7aae731e-68bd-47d2-8e05-acae2e2c254c",
+          "kind": "date",
+          "text": "Monday, December 25, 2017",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2017,
+            "month": 12,
+            "day": 25,
+            "weekday": 1
+          }
+        },
+        {
+          "id": "40115a39-16a3-4fdd-b29b-96694b489f25",
+          "from": "me",
+          "text": "누나 오고 있어요?",
+          "time": "03:30"
+        },
+        {
+          "id": "fc2b0e28-e138-4128-bc00-63fd82145700",
+          "from": "me",
+          "text": "누나 무슨 일 있어요?",
+          "time": "03:30"
+        },
+        {
+          "id": "d2b6759e-c8d1-42a8-be05-70b757ff9608",
+          "from": "me",
+          "text": "전화는 왜 꺼뒀어",
+          "time": "03:30"
+        },
+        {
+          "id": "5e884865-7b44-4150-b1bc-5a4f063ced04",
+          "from": "me",
+          "text": "누나",
+          "time": "03:30"
+        },
+        {
+          "id": "bce372e4-74af-46c0-803d-9d10d5e6909c",
+          "kind": "date",
+          "text": "Thursday, December 28, 2017",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2017,
+            "month": 12,
+            "day": 28,
+            "weekday": 4
+          }
+        },
+        {
+          "id": "8c8fe635-2348-4b22-806c-83be741f89c2",
+          "from": "me",
+          "text": "누나 거짓말이죠",
+          "time": "03:31"
+        },
+        {
+          "id": "72a5ed40-b3fa-4cc6-92f3-c1b6f59fe986",
+          "from": "me",
+          "text": "갑자기 유학이 무슨 말이에요",
+          "time": "03:31"
+        },
+        {
+          "id": "97b3eade-5104-4349-b279-826680435ca6",
+          "from": "me",
+          "text": "저한테는 얘기를 좀 하지",
+          "time": "03:31"
+        },
+        {
+          "id": "1d1ce09a-696b-42dc-b8d5-a57a0d94bfd7",
+          "kind": "date",
+          "text": "Monday, January 1, 2018",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2018,
+            "month": 1,
+            "day": 1,
+            "weekday": 1
+          }
+        },
+        {
+          "id": "fd0b9f56-b922-4b47-8428-7cfcad05cda0",
+          "from": "me",
+          "text": "누나",
+          "time": "03:32"
+        },
+        {
+          "id": "a718aa89-364a-4cda-bd54-0880db6804f0",
+          "from": "me",
+          "text": "그냥요",
+          "time": "03:32"
+        },
+        {
+          "id": "df721996-674c-4eed-8603-db861eae8eb3",
+          "from": "me",
+          "text": "잘 지내요 열아홉에도",
+          "time": "03:32"
+        },
+        {
+          "id": "1a42ee2a-1fa9-4d6a-8d80-c02fad9fcb85",
+          "from": "me",
+          "text": "보고 싶어요",
+          "time": "03:32"
+        },
+        {
+          "id": "418f7aa1-d42f-49fb-9eb8-91f08c46ae37",
+          "kind": "date",
+          "text": "Monday, March 5, 2018",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2018,
+            "month": 3,
+            "day": 5,
+            "weekday": 1
+          }
+        },
+        {
+          "id": "f3f32982-ad91-43e6-93dd-b78d928c106d",
+          "from": "me",
+          "text": "등교하는데 누나가 없는 건 기분이 조금 이상하네",
+          "time": "03:33"
+        },
+        {
+          "id": "c858d25a-c27a-48ae-af15-340fa4e8d977",
+          "from": "me",
+          "text": "거기서도 학교는 다니죠?",
+          "time": "03:33"
+        },
+        {
+          "id": "2325f91c-add0-4a4c-8ebb-e446dfdb2840",
+          "kind": "date",
+          "text": "Wednesday, May 16, 2018",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2018,
+            "month": 5,
+            "day": 16,
+            "weekday": 3
+          }
+        },
+        {
+          "id": "12d43676-e1cf-4427-8f11-f1985788dc0a",
+          "from": "me",
+          "text": "오늘부터 황금사자기 시작이에요",
+          "time": "03:35"
+        },
+        {
+          "id": "0bd02ce9-1917-496d-8e17-d7dbc6ea5457",
+          "from": "me",
+          "text": "저 선발이래요",
+          "time": "03:35"
+        },
+        {
+          "id": "b30bb605-0bb8-4f59-9a54-d7dddc996876",
+          "from": "me",
+          "text": "잘할 수 있겠죠",
+          "time": "03:35"
+        },
+        {
+          "id": "aaf85224-91a8-422d-840e-a419d5610a28",
+          "kind": "date",
+          "text": "Friday, July 11, 2018",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2018,
+            "month": 7,
+            "day": 11,
+            "weekday": 5
+          }
+        },
+        {
+          "id": "78718584-0c2f-42b1-a440-99c91706130c",
+          "from": "me",
+          "text": "청룡기 선발도 저예요",
+          "time": "03:36"
+        },
+        {
+          "id": "8e6a0e33-feee-4632-b30b-bbeb2633d714",
+          "from": "me",
+          "text": "어깨가 조금 아픈 것 같기도 하고요",
+          "time": "03:36"
+        },
+        {
+          "id": "4d17ff79-5b40-4df6-bb34-1678e133c89a",
+          "from": "me",
+          "text": "잘 모르겠네",
+          "time": "03:36"
+        },
+        {
+          "id": "b0335cd6-cab0-460c-a804-8f87879e5d98",
+          "from": "me",
+          "text": "누나 손목은 괜찮은가",
+          "time": "03:36"
+        },
+        {
+          "id": "5583f35c-241e-4d07-9412-c23642af6b52",
+          "kind": "date",
+          "text": "Tuesday, December 25, 2018",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2018,
+            "month": 12,
+            "day": 25,
+            "weekday": 2
+          }
+        },
+        {
+          "id": "888e8e20-d1c9-4b54-88fc-9d73a9c95525",
+          "from": "me",
+          "text": "벌써 크리스마스네요",
+          "time": "03:37"
+        },
+        {
+          "id": "197c7d23-2edf-4b1b-ae99-145b652a6dd2",
+          "from": "me",
+          "text": "안 기다리겠다고 했는데 생각이 나는 건 어쩔 수가 없나봐요",
+          "time": "03:37"
+        },
+        {
+          "id": "aa1b96e1-cd7c-422b-971e-5b82019da4cb",
+          "from": "me",
+          "text": "밉다",
+          "time": "03:37"
+        },
+        {
+          "id": "c7f3a464-b508-449e-8319-02981b12b604",
+          "kind": "date",
+          "text": "Wednesday, July 15, 2019",
+          "dateParts": {
+            "mode": "calendar",
+            "year": 2019,
+            "month": 7,
+            "day": 15,
+            "weekday": 3
+          }
+        },
+        {
+          "id": "df5d8232-3a64-467d-a8a5-5432271c5adb",
+          "from": "them",
+          "text": "잘 지냈어?",
+          "time": "03:38"
+        }
+      ],
+      "draft": "",
+      "timelineVersion": 1
+    }
+  ],
+  "photos": [
+    {
+      "id": "253e3ade-bd86-47f5-bc24-c7124c19b9a8",
+      "src": "assets/1.jpg",
+      "caption": "",
+      "date": "2015-07-11",
+      "favorite": false
+    },
+    {
+      "id": "df576b94-50d5-4336-8eee-6a4b4da673ad",
+      "src": "assets/2.jpg",
+      "caption": "",
+      "date": "2016-12-25",
+      "favorite": false
+    },
+    {
+      "id": "1213638b-af8a-4da3-a835-288208a1f76e",
+      "src": "assets/3.jpg",
+      "caption": "",
+      "date": "2017-03-06",
+      "favorite": false
+    }
+  ],
+  "notes": [
+    {
+      "id": "cd631223-bdcb-40b7-9e4f-3329733378b8",
+      "title": "야구",
+      "body": "하체 지탱 똑바로\n릴리스 포인트 일정하게 유지\n제구 안 잡힐 때 구속 욕심 X\n초구 스트라이크 비율 높이기\n투 스트에서 방심 않기\n주자 상황 확인 신경써서",
+      "pinned": false,
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "8f412b6e-2ce1-4182-8a21-c5edd97f00b8",
+      "title": "누나",
+      "body": "생일 000707\n키 172 옷 사이즈 S 발 사이즈 240\n좋아하는 것 나 피아노 소동물 사탕(초콜릿은 싫어함)\n싫어하는 것 거짓말 매운 것\n너의 이름은이 재밌다 평범한 로맨스 영화는 그닥\n공포 영화 안 봄\n여름보다 겨울\n산보다 바다\n차이콥스키가 제일 좋다고 했는데 나보다는 아님\n크리스마스는 꼭 같이 보내기",
+      "pinned": false,
+      "updated": "2026-12-18"
+    }
+  ],
+  "calls": [
+    {
+      "id": "aae72b71-e9ab-4e02-b873-db0c2616eedb",
+      "type": "missed",
+      "contactId": "4a25436d-83e5-4ee6-b8a7-c228b7e5a789",
+      "date": "2019-07-15"
+    },
+    {
+      "id": "a07811e1-1431-4fdf-a67f-56779195ea93",
+      "type": "outgoing",
+      "contactId": "142a317e-e76d-4741-8199-6763cb35bcac",
+      "date": "2019-07-15"
+    },
+    {
+      "id": "b3291a4a-ca82-415c-8604-7fb9ab965936",
+      "type": "outgoing",
+      "contactId": "142a317e-e76d-4741-8199-6763cb35bcac",
+      "date": "2019-07-11"
+    },
+    {
+      "id": "d35dbbdb-fa64-4a5d-8755-90ebe431aaa4",
+      "type": "incoming",
+      "contactId": "97e2f35e-a1e1-4855-9dc1-f48a9940d410",
+      "date": "2019-07-07"
+    },
+    {
+      "id": "1c9ba422-f0cc-4578-903d-5f8a006aaba5",
+      "type": "incoming",
+      "contactId": "97e2f35e-a1e1-4855-9dc1-f48a9940d410",
+      "date": "2019-06-22"
+    },
+    {
+      "id": "1d2cac0b-e8b3-42ea-92e3-1f596ec489fe",
+      "type": "incoming",
+      "contactId": "142a317e-e76d-4741-8199-6763cb35bcac",
+      "date": "2019-06-13"
+    },
+    {
+      "id": "e427dc86-61a8-44e7-aa43-c88d0f4bd2fa",
+      "type": "incoming",
+      "contactId": "83101eef-a83b-43ef-8b96-696ffc5c549e",
+      "date": "2019-06-01"
+    },
+    {
+      "id": "7ca7b58f-df58-47d3-9b34-c0982c70a840",
+      "type": "incoming",
+      "contactId": "142a317e-e76d-4741-8199-6763cb35bcac",
+      "date": "2019-05-28"
+    },
+    {
+      "id": "f53ca9ff-e6e3-4045-b13a-3524e5459efb",
+      "type": "outgoing",
+      "contactId": "142a317e-e76d-4741-8199-6763cb35bcac",
+      "date": "2019-05-20"
+    },
+    {
+      "id": "fff10ace-c40a-474a-b762-0506e12c97f5",
+      "type": "incoming",
+      "contactId": "97e2f35e-a1e1-4855-9dc1-f48a9940d410",
+      "date": "2019-05-02"
+    }
+  ],
+  "browser": {
+    "sites": [
+      {
+        "id": "97d4ba81-b95c-4d96-96d6-e3923f777f73",
+        "name": "어깨 통증 치…"
+      }
+    ],
+    "searches": [
+      {
+        "id": "c104e01d-3f42-4d80-904d-8c711e5b59dd",
+        "query": "어깨 통증 치료 방법"
+      },
+      {
+        "id": "41e13951-c2b3-4562-9b2e-b3ac86d6043b",
+        "query": "강릉 정형외과"
+      },
+      {
+        "id": "e4836f51-9897-43f8-970a-fe11811b023d",
+        "query": "어깨 수술 비용"
+      },
+      {
+        "id": "32cb9cf3-97a2-402b-a766-3ee9379227a3",
+        "query": "입스 증상"
+      },
+      {
+        "id": "5bc5b98c-a2bf-41dd-89a7-74bd0e1ebc56",
+        "query": "한국에서 뉴욕"
+      }
+    ]
+  },
+  "updatedAt": "2026-12-17T19:33:55.252Z"
+}
